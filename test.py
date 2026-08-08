@@ -1,3 +1,3 @@
-price = 65
+price = 90
 print (price)
 
